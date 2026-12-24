@@ -1,18 +1,17 @@
-### Hi there
-<img src="https://c.tenor.com/XMvXpoXRgIUAAAAi/anko-kitashirakawa-tamako-market.gif" /> <br />
----
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=MoriSummerZ&theme=tokyonight&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
-[![WakaTime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=morisummerz&show_icons=true&theme=tokyonight&langs_count=5)](https://github.com/anuraghazra/github-readme-stats)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoriSummerz/MoriSummerZ/output/forest-night.svg" />
+  <img alt="morisummer: a forest grown from my last year of GitHub contributions" src="https://raw.githubusercontent.com/MoriSummerz/MoriSummerZ/output/forest-day.svg" width="100%" />
+</picture>
 
-<hr>
+### Hi, I'm Nikita
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/morisummerz/morisummerz/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/morisummerz/morisummerz/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/morisummerz/morisummerz/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
+I'm a full-stack engineer and a student at Innopolis University. I write Python on the backend and whatever the project needs on the frontend. I'm also into infosec.
 
-<hr>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoriSummerz/MoriSummerZ/main/forest/tools-night.svg" />
+  <img alt="Tools I use: Python, FastAPI, PostgreSQL, Redis, TypeScript, React, Docker, Kubernetes, Terraform, Grafana" src="https://raw.githubusercontent.com/MoriSummerz/MoriSummerZ/main/forest/tools-day.svg" width="500" />
+</picture>
 
+Say hi on [Telegram](https://t.me/MoriSummerz).
+
+<sub>The forest is my last year on GitHub. Each tree is one week: the more I contributed, the taller it grew, and a week off leaves a clearing. Switch GitHub to dark mode to see it at night, with fireflies for the last seven days.</sub>
