@@ -12,6 +12,6 @@ I'm a full-stack engineer and a student at Innopolis University. I write Python 
   <img alt="Tools I use: Python, FastAPI, PostgreSQL, Redis, TypeScript, React, Docker, Kubernetes, Terraform, Grafana" src="https://raw.githubusercontent.com/MoriSummerz/MoriSummerZ/main/forest/tools-day.svg" width="500" />
 </picture>
 
-Say hi on [Telegram](https://t.me/MoriSummerz).
+Say hi on [Telegram](https://t.me/morisummer).
 
 <sub>The forest is my last year on GitHub. Each tree is one week: the more I contributed, the taller it grew, and a week off leaves a clearing. Switch GitHub to dark mode to see it at night, with fireflies for the last seven days.</sub>
